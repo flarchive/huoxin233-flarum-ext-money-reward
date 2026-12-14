@@ -1,0 +1,68 @@
+huoxin-money-reward:
+  lib:
+    modal:
+      title: 向所有用户发放奖励
+      amount: 金额
+      notify: 向用户发送站内通知
+      message: 消息
+      messagePlaceholder: 启用通知以附带自定义消息
+      messageHelp: 可选。自定义消息将覆盖默认通知文本。请在消息中写明金额，因为默认金额将不再单独显示。
+      suspended: 包含封禁用户
+      lastActivity: 仅限于此日期之后活跃的用户
+      preview: 当前匹配 {count} 位用户。
+      submit: 发放
+      success: 已向 {count} 位用户发放奖励！
+
+  admin:
+    settings:
+      send: 向全体用户发放奖励
+      preselection: 预设金额（英文逗号分隔，可选项）
+      min: 最低自定义金额
+      max: 最高自定义金额
+      decimals: 自定义金额最大小数位数
+      createMoneyByDefault: 默认启用“不消耗余额进行打赏”
+      rewardPrivatePosts: 允许打赏私密帖子（例如 FoF Byobu）
+    permissions:
+      seeMoneyRewardHistory: 查看其他用户的打赏记录
+      rewardWithMoney: 使用余额打赏其他用户
+      customAmounts: 自定义打赏金额
+      createMoney: 不消耗余额用于打赏
+      auditPrivateRewards: 在打赏记录中查看私密或已隐藏的帖子（审计）
+
+  forum:
+    modal:
+      title: 打赏
+      target: "打赏「{username}」的帖子 #{number}"
+      optionCustom: 自定义
+      balance: "余额：{amount}"
+      label:
+        custom: 自定义金额
+        create: 不消耗余额来进行打赏
+        comment: 留言（公开）
+      submit: 提交
+      success: 已打赏作者！
+    profile:
+      nav: 打赏记录
+      title: 打赏记录
+      empty: 暂无打赏记录。
+      loadMore: 加载更多
+    money-history:
+      sent: "打赏了 {receiverUsername} 在<postLink>主题 #{discussionId} 的帖子 #{postNumber}</postLink>"
+      received: "收到了 {giverUsername} 对<postLink>主题 #{discussionId} 帖子 #{postNumber}</postLink>的打赏"
+      money_received: 管理员向全体用户发放奖励
+    post:
+      action: 打赏
+      section: 本楼收到的打赏
+    record:
+      from: 来自
+      to: 给
+      post: "在主题「{title}」的 <a>帖子 #{number}</a>"
+      privatePost: 于私密或已隐藏的帖子
+      comment: "留言："
+    notification:
+      moneyReceived: 收到奖励 {amount}
+
+  api:
+    error:
+      decimals: 金额最多允许 {decimals} 位小数。
+      notEnoughFunds: 余额不足。
