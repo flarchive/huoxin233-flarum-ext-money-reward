@@ -2,13 +2,13 @@
 
 > **Read-only archive of released versions of huoxin/money-reward.** Not for installation: use [Packagist](https://packagist.org/packages/huoxin/money-reward) or the [upstream repository](https://github.com/huoxin233/flarum-ext-money-reward).
 
-**0** versions archived · Latest: [`1.0.0`](https://github.com/flarchive/huoxin233-flarum-ext-money-reward/tree/archive/v1.0.0) · License: `MIT` · Flarum: `^1.2.0`
+**1** versions archived · Latest: [`1.0.0`](https://github.com/flarchive/huoxin233-flarum-ext-money-reward/tree/archive/v1.0.0) · License: `MIT` · Flarum: `^1.2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `1.0.0` | 2026-12-14 | `^1.2.0` | [Browse](https://github.com/flarchive/huoxin233-flarum-ext-money-reward/tree/archive/v1.0.0) |
 
 Catalog entry: [packages/huoxin233-flarum-ext-money-reward.json](https://github.com/flarchive/archive-index/blob/main/packages/huoxin233-flarum-ext-money-reward.json)
 
