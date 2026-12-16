@@ -1,0 +1,184 @@
+/*
+ * This file is part of huoxin/money-reward.
+ *
+ * Copyright (c) 2026 huoxin.
+ *
+ * For the full copyright and license information, please view the LICENSE.md
+ * file that was distributed with this source code.
+ */
+
+.SendMoneyModal {
+  @media (min-width: 768px) {
+    max-width: 540px;
+  }
+
+  .Modal-content {
+    overflow: visible;
+  }
+
+  .AutocompleteDropdown {
+    display: block;
+    width: 100%;
+
+    .Dropdown-suggestions {
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+    }
+  }
+
+  .Input {
+    display: flex;
+    width: 100%;
+
+    .FormControl {
+      width: 100%;
+    }
+  }
+}
+
+.SendMoneyModal-fieldHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 7px;
+
+  label {
+    display: block;
+    margin: 0;
+    font-weight: bold;
+    color: var(--control-color);
+  }
+}
+
+.SendMoneyModal-modeToggle {
+  padding: 0;
+  font-size: 12px;
+  font-weight: normal;
+  height: auto;
+}
+
+.SendMoneyModal-recipientPicker {
+  position: relative;
+  display: block;
+}
+
+.SendMoneyModal-recipientBox {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  height: auto;
+  min-height: 36px;
+  padding: 5px 8px;
+  cursor: text;
+
+  &.focused {
+    border-color: var(--primary-color);
+  }
+
+  .Pill {
+    gap: 0;
+    background: var(--control-bg);
+    color: var(--control-color);
+    border-radius: var(--border-radius);
+    padding: 2px 6px;
+    font-size: 13px;
+
+    > * {
+      background: transparent;
+      color: inherit;
+      padding: 0;
+      line-height: 20px;
+    }
+
+    .Pill-content {
+      gap: 5px;
+    }
+
+    .Badge {
+      width: 18px;
+      height: 18px;
+      line-height: 18px;
+      font-size: 10px;
+    }
+
+    .Avatar {
+      --size: 18px;
+    }
+
+    .Button {
+      margin-inline-start: 4px;
+      padding: 0 2px;
+      color: var(--muted-color);
+
+      &:hover {
+        color: var(--text-color);
+      }
+    }
+  }
+}
+
+.SendMoneyModal-fallbackGroupIcon {
+  color: var(--muted-color);
+  width: 18px;
+  text-align: center;
+}
+
+.SendMoneyModal-recipientInput {
+  flex: 1 1 140px;
+  min-width: 120px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  padding: 2px 0;
+  color: inherit;
+  font: inherit;
+}
+
+.SendMoneyModal-recipientMenu {
+  display: block;
+  width: 100%;
+  max-height: 240px;
+  overflow-y: auto;
+  box-sizing: border-box;
+
+  .UserSearchResult {
+    margin: 0;
+
+    > button {
+      padding: 8px 14px;
+    }
+
+    .Avatar {
+      --size: 24px;
+    }
+  }
+}
+
+.SendMoneyModal-groupOption {
+  > button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .Badge {
+    width: 22px;
+    height: 22px;
+    line-height: 22px;
+    font-size: 11px;
+    flex-shrink: 0;
+  }
+
+  .SendMoneyModal-fallbackGroupIcon {
+    width: 22px;
+  }
+}
+
+.SendMoneyModal-searchLoading,
+.SendMoneyModal-searchEmpty {
+  padding: 8px 14px;
+}
